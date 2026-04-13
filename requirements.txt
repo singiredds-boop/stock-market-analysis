@@ -1,0 +1,8 @@
+yfinance
+plotly
+ta-lib
+pandas
+jupyter
+matplotlib
+numpy
+pandas
